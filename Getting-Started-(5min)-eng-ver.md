@@ -206,7 +206,7 @@ If you publish the object, you will receive the data in the form of json.
 
 'ZolaJsonSerializer' provided by zsmq makes it easy to deserialize json.
 
-# 실행해봅시다!
+# Let's run!
 
 All preparations are now complete.
 
