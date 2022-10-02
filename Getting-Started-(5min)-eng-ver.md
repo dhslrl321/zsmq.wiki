@@ -15,7 +15,7 @@ The example implements the following situations:
   - `ORDER-CONFIRMED` 's payload is java object
   - `ORDER-CANCELED` 's payload is simple text (string)
 
-# 순서
+# Step
 
 The configuration order follows the quickstart's step in [README](https://github.com/dhslrl321/zsmq)
 
