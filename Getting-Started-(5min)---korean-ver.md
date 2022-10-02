@@ -233,3 +233,9 @@ Object 를 publish 한다면 json 형태로 데이터를 받아옵니다.
 <img width="1481" alt="image" src="https://user-images.githubusercontent.com/48385288/193456066-8ff8a0f4-c781-466a-b1c3-ca402e9a9749.png">
 
 하나는 json 형태 그대로, 다른 하나는 객체에서 꺼내온대로 잘 출력되었네요,
+
+이제 나머지 cancel 도 호출하면 동일하게 결과가 나올 것입니다.
+
+<img width="1272" alt="image" src="https://user-images.githubusercontent.com/48385288/193456156-9a8d55a8-4bce-4f34-995f-24fc73b67ffb.png">
+
+<img width="1435" alt="image" src="https://user-images.githubusercontent.com/48385288/193456187-83c9ec37-04ff-4919-a522-78696d15ac7b.png">
