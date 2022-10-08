@@ -1,12 +1,12 @@
 ## References
 
-<img width="1188" alt="image" src="https://user-images.githubusercontent.com/48385288/194196781-30cdff53-c82b-4535-9959-fdf1fa3d485e.png">
-
 ### MOM
 
-- [https://docs.oracle.com/cd/E19148-01/820-0532/6nc919fai/index.html](https://docs.oracle.com/cd/E19148-01/820-0532/6nc919fai/index.html)
+- [message 지향 아키텍처, oracle](https://docs.oracle.com/cd/E19148-01/820-0532/6nc919fai/index.html)
+- [message broker vs message queue, dreamix](https://dreamix.eu/blog/dreamix/message-queue-vs-message-broker-whats-the-difference)
 
 ### SQS
 
-- [https://devocean.sk.com/blog/techBoardDetail.do?ID=163290](https://devocean.sk.com/blog/techBoardDetail.do?ID=163290)
-- [https://javabom.tistory.com/60](https://javabom.tistory.com/60)
+- [AWS SQS (Simple Queue Service, devocean) 정리 (연재#1)](https://devocean.sk.com/blog/techBoardDetail.do?ID=163290)
+- [AWS SQS 다루기, javabom](https://javabom.tistory.com/60)
+
