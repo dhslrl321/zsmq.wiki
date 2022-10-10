@@ -20,6 +20,9 @@
   - [singleton idiom, wikipedia](https://en.wikipedia.org/wiki/Initialization-on-demand_holder_idiom)
   - [java singleton 고도화, limkydev.tistory](https://limkydev.tistory.com/67)
 
+### Testing
+
+- [Message Queue Performance, openstack](https://docs.openstack.org/developer/performance-docs/test_plans/mq/plan.html)
 
 ### Open Source repository
 
