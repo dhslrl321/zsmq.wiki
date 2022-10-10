@@ -12,3 +12,7 @@
 - [AWS SQS (Simple Queue Service, devocean) 정리 (연재#1)](https://devocean.sk.com/blog/techBoardDetail.do?ID=163290)
 - [AWS SQS 다루기, javabom](https://javabom.tistory.com/60)
 
+### Open Source repository
+
+- [spring framework github](https://github.com/spring-projects/spring-framework/blob/main/CONTRIBUTING.md)
+- [redis github](https://github.com/redis/redis)
