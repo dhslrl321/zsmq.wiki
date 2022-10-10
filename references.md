@@ -14,8 +14,9 @@
 
 ### Java
 
-- singleton idiom
+- thread
   - [ThreadPoolExecutor에 대한 오해와 진실, leeyh0216's devlog](https://leeyh0216.github.io/posts/truth_of_threadpoolexecutor/)
+- singleton idiom
   - [singleton idiom, wikipedia](https://en.wikipedia.org/wiki/Initialization-on-demand_holder_idiom)
   - [java singleton 고도화, limkydev.tistory](https://limkydev.tistory.com/67)
 
