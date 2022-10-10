@@ -22,6 +22,7 @@
 
 ### Testing
 
+- [성능 측정 가이드](https://ko.myservername.com/complete-performance-testing-guide-with-examples)
 - [Message Queue Performance, openstack](https://docs.openstack.org/developer/performance-docs/test_plans/mq/plan.html)
 
 ### Open Source repository
