@@ -2,7 +2,7 @@
 
 ### MOM
 
-- [간단한 메시지 큐는 Rebus로](https://blog.popekim.com/ko/2022/07/17/rebus-for-nonscalable-message-queue.html)
+- [간단한 메시지 큐는 Rebus로, popekim](https://blog.popekim.com/ko/2022/07/17/rebus-for-nonscalable-message-queue.html)
 - [message 지향 아키텍처, oracle](https://docs.oracle.com/cd/E19148-01/820-0532/6nc919fai/index.html)
 - [message broker vs message queue, dreamix](https://dreamix.eu/blog/dreamix/message-queue-vs-message-broker-whats-the-difference)
 - [메시징 응용 프로그램의 성능을 최적화하기 위해 Message Queue 서비스를 분석하고 조정하는 방법](https://docs.oracle.com/cd/E19701-01/817-7207/tuning.html)
