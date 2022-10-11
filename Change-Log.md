@@ -31,14 +31,14 @@
 
 # Docker 
 
-### dashboard
+### `dashboard`
 
 - **1.0.0**
   - initial deploy
 - **1.0.1** ✅
   - fix [#13](https://github.com/dhslrl321/zsmq/issues/13)
 
-### zsmq server
+### `zsmq-server`
 
 - **1.0.0** ✅
   - initial deploy
