@@ -24,6 +24,7 @@
 
 - [성능 측정 가이드](https://ko.myservername.com/complete-performance-testing-guide-with-examples)
 - [Message Queue Performance, openstack](https://docs.openstack.org/developer/performance-docs/test_plans/mq/plan.html)
+- [AWS Beanstlak 를 이용한 성능 튜닝 시리즈, 기억보단 기록을](https://jojoldu.tistory.com/318)
 
 ### Open Source repository
 
