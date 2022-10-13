@@ -14,17 +14,18 @@
 
 ### Java
 
-- thread
+- **thread**
   - [ThreadPoolExecutor에 대한 오해와 진실, leeyh0216's devlog](https://leeyh0216.github.io/posts/truth_of_threadpoolexecutor/)
-- singleton idiom
+- **singleton idiom**
   - [singleton idiom, wikipedia](https://en.wikipedia.org/wiki/Initialization-on-demand_holder_idiom)
   - [java singleton 고도화, limkydev.tistory](https://limkydev.tistory.com/67)
 
 ### Testing
 
-- [성능 측정 가이드](https://ko.myservername.com/complete-performance-testing-guide-with-examples)
-- [Message Queue Performance, openstack](https://docs.openstack.org/developer/performance-docs/test_plans/mq/plan.html)
-- [AWS Beanstlak 를 이용한 성능 튜닝 시리즈, 기억보단 기록을](https://jojoldu.tistory.com/318)
+- **performance test**
+  - [성능 측정 가이드](https://ko.myservername.com/complete-performance-testing-guide-with-examples)
+  - [Message Queue Performance, openstack](https://docs.openstack.org/developer/performance-docs/test_plans/mq/plan.html)
+  - [AWS Beanstlak 를 이용한 성능 튜닝 시리즈, 기억보단 기록을](https://jojoldu.tistory.com/318)
 
 ### Open Source repository
 
