@@ -14,7 +14,6 @@
 ### **1.0.0** ✅
   - initial deploy
 ### **1.0.1** 🆕
-  - fix [#13](https://github.com/dhslrl321/zsmq/issues/13)
   - fix [#16](https://github.com/dhslrl321/zsmq/issues/16)
   - fix [#21](https://github.com/dhslrl321/zsmq/issues/21)
   - moved `ZolaMessageListeningProcessor` to domain-core
