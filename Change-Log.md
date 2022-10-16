@@ -11,7 +11,6 @@
   - initial deploy
 - **1.0.1** 🆕
   - fix [#16](https://github.com/dhslrl321/zsmq/issues/16)
-  - fix [#21](https://github.com/dhslrl321/zsmq/issues/21)
   - add integration tests module
 
 # Spring
@@ -20,16 +19,23 @@
 
 - **1.0.0** ✅
   - initial deploy
+- **1.0.1** 🆕
+  - fix [#16](https://github.com/dhslrl321/zsmq/issues/16)
+  - moved `ZolaMessageListeningProcessor` to domain-core
 
 ### `zola-messaging-spring-boot-autoconfigure`
 
 - **1.0.0** ✅
   - initial deploy
+- **1.0.1** 🆕
+  - fix [#21](https://github.com/dhslrl321/zsmq/issues/21)
 
 ### `zola-messaging-spring-boot-starter`
 
 - **1.0.0** ✅
   - initial deploy
+- **1.0.1** 🆕
+  - dangling update
 
 # Docker 
 
