@@ -3,6 +3,12 @@
 - ✅ : now deploying version
 - 🆕 : waiting for deploy
 
+### Lts
+
+- spring-boot-starter : **1.0.1**
+- docker.dashboard : **1.0.1**
+- docker.server : **1.0.0**
+
 # Java
 
 ### `zola-messaging-core`
