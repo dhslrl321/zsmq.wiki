@@ -11,6 +11,8 @@
   - initial deploy
 - **1.0.1** 🆕
   - fix [#16](https://github.com/dhslrl321/zsmq/issues/16)
+  - fix [#21](https://github.com/dhslrl321/zsmq/issues/21)
+  - add integration tests module
 
 # Spring
 
