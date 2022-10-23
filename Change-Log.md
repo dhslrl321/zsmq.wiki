@@ -15,7 +15,7 @@
   - initial deploy
 ### **1.0.1** 🆕
   - fix [#16](https://github.com/dhslrl321/zsmq/issues/16)
-  - refactor [#21](https://github.com/dhslrl321/zsmq/issues/21)
+  - refactor [#21](https://github.com/dhslrl321/zsmq/issues/21), #29
   - moved `ZolaMessageListeningProcessor` to domain-core
 
 # Docker 
